@@ -47,18 +47,18 @@ public class ControladorTorneo {
                     break;
 
                 default:
-                    vista.mostrarMensaje("Opción incorrecta");
+                    vista.mostrarMensaje("Opción incorrecta❌");
             }
         }
     }
 
     private void cargarLuchadoresPredeterminados() {
 
-        Luchador l1 = new Luchador("Conor");
-        Luchador l2 = new Luchador("Khabib");
-        Luchador l3 = new Luchador("Adesanya");
-        Luchador l4 = new Luchador("Volkanovski");
-        Luchador l5 = new Luchador("Topuria");
+        Luchador l1 = new Luchador("Conor\uD83D\uDC2F");
+        Luchador l2 = new Luchador("Khabib\uD83E\uDD85");
+        Luchador l3 = new Luchador("Adesanya\uD83E\uDD81");
+        Luchador l4 = new Luchador("Volkanovski\uD83D\uDEE1\uFE0F\n");
+        Luchador l5 = new Luchador("Topuria\uD83D\uDC02");
 
         torneo.agregarLuchador(l1);
         torneo.agregarLuchador(l2);
@@ -71,7 +71,7 @@ public class ControladorTorneo {
         String nombre = vista.pedirNombre();
         Luchador l = new Luchador(nombre);
         torneo.agregarLuchador(l);
-        vista.mostrarMensaje("Luchador añadido correctamente.");
+        vista.mostrarMensaje("Luchador añadido correctamente.✅");
     }
 
     private void mostrarLuchadores() {
@@ -98,15 +98,15 @@ public class ControladorTorneo {
             if (resultado == 0) {
                 l1.sumarVictoria();
                 l2.sumarDerrota();
-                vista.mostrarMensaje("Ganador: " + l1.getNombre());
+                vista.mostrarMensaje("Ganador: " + l1.getNombre() + "\uD83C\uDFC6");
             } else {
                 l2.sumarVictoria();
                 l1.sumarDerrota();
-                vista.mostrarMensaje("Ganador: " + l2.getNombre());
+                vista.mostrarMensaje("Ganador: " + l2.getNombre() + "\uD83C\uDFC6");
             }
 
         } else {
-            vista.mostrarMensaje("IDs no válidos.");
+            vista.mostrarMensaje("IDs no válidos.❌");
         }
     }
 }

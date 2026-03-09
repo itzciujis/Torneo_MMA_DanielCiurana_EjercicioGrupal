@@ -11,12 +11,12 @@ public class Vista {
     }
 
     public int mostrarMenu() {
-        System.out.println("\n--- TORNEO MMA ---");
-        System.out.println("1. Añadir luchador");
-        System.out.println("2. Mostrar luchadores");
-        System.out.println("3. Simular combate");
-        System.out.println("4. Mostrar ranking");
-        System.out.println("0. Salir");
+        System.out.println("--- TORNEO MMA ---");
+        System.out.println("1. Añadir luchador➕");
+        System.out.println("2. Mostrar luchadores\uD83D\uDC40");
+        System.out.println("3. Combate\uD83E\uDD4A");
+        System.out.println("4. Mostrar ranking\uD83C\uDFC6");
+        System.out.println("0. Salir\uD83D\uDEAA");
         System.out.print("Opción: ");
         return sc.nextInt();
     }
